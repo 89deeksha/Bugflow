@@ -1,12 +1,61 @@
-# React + Vite
+🚀 Bugflows Login UI – React + Vite
+A simple and responsive login screen built using React.js and Vite, as part of the Bugflows UI Assessment.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<!-- (optional) replace with actual screenshot path if available -->
 
-Currently, two official plugins are available:
+📌 Project Overview
+This project is a recreation of the login screen shared by Bugflows. It is designed with modern frontend practices and built with a focus on clean structure, component reusability, and simplicity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📂 Folder Structure
+pgsql
+Copy
+Edit
+bugflows-login/
+├── public/
+├── src/
+│   ├── components/
+│   │   └── LoginForm.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
+⚙️ Installation & Setup
+Follow the steps below to set up and run the project locally.
 
-## Expanding the ESLint configuration
+1. Clone the repository
+bash
+Copy
+Edit
+git clone https://github.com/your-username/bugflows-login-ui.git
+cd bugflows-login-ui
+2. Create a Vite Project (if not already created)
+bash
+Copy
+Edit
+npm create vite@latest
+Choose:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Framework: React
+Variant: JavaScript
+
+Then replace the default files with your own if necessary.
+
+3. Install dependencies
+bash
+Copy
+Edit
+npm install
+4. Run the development server
+bash
+Copy
+Edit
+npm run dev
+Visit http://localhost:5173 in your browser to see the app.
+
+🛠 Tech Stack
+React.js – For building the UI components.
+
+Vite – For fast frontend tooling and hot reload.
+
+CSS – For styling the login screen.
+
